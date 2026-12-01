@@ -1,0 +1,42 @@
+{
+  "repo": "Lenovo-Y-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo Y",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Y (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/Y/Y40p-80",
+      "slug": "lenovo-y40p-80-efi",
+      "title_en": "Lenovo Y40p-80",
+      "folder": "Lenovo-Y40p-80",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/Y/Y410P Y430P Y510P",
+      "slug": "lenovo-y410p-y430p-y510p-efi",
+      "title_en": "Lenovo Y410P Y430P Y510P",
+      "folder": "Lenovo-Y410P-Y430P-Y510P",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/Y/Y700-ISK",
+      "slug": "lenovo-y700-isk-efi",
+      "title_en": "Lenovo Y700-ISK",
+      "folder": "Lenovo-Y700-ISK",
+      "version": "1.0.8"
+    }
+  ]
+}
