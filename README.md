@@ -1,43 +1,36 @@
-# Lenovo Y — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="Lenovo Y Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-3-green.svg)](https://ocboot.com)
+<h1 align="center">Lenovo Y — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **Lenovo Y** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>Lenovo Y</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **Lenovo Y40p-80** | - | - | macOS | [Download 7z](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y40p-80-EFI.7z) · [Details](https://ocboot.com/lenovo-y40p-80-efi/) |
-| **Lenovo Y410P Y430P Y510P** | - | - | macOS | [Download 7z](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y410P-Y430P-Y510P-EFI.7z) · [Details](https://ocboot.com/lenovo-y410p-y430p-y510p-efi/) |
-| **Lenovo Y700-ISK** | - | - | macOS | [Download 7z](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y700-ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-y700-isk-efi/) |
+- **Lenovo Y40p-80** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y40p-80-EFI.7z) · [Details](https://ocboot.com/lenovo-y40p-80-efi/)
+- **Lenovo Y410P Y430P Y510P** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y410P-Y430P-Y510P-EFI.7z) · [Details](https://ocboot.com/lenovo-y410p-y430p-y510p-efi/)
+- **Lenovo Y700-ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y700-ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-y700-isk-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### Lenovo Y40p-80
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Compatible with: Xiaoxin Chuse Edition I2000_V4000.
+## Disclaimer
 
-### Lenovo Y410P Y430P Y510P
-
-The stock Wi-Fi card is likely unsupported; you can swap it for a Broadcom BCM94352HMB card. Recommended maximum macOS version is Big Sur 11.
-
-### Lenovo Y700-ISK
-
-Everything else is basically working except the dGPU.
-
-Same as IdeaPad Y700-14ISK / 15ISK.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
