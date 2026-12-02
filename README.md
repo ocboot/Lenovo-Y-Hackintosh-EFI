@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Lenovo Y40p-80** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y40p-80-EFI.7z) · [Details](https://ocboot.com/lenovo-y40p-80-efi/)
-- **Lenovo Y410P Y430P Y510P** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y410P-Y430P-Y510P-EFI.7z) · [Details](https://ocboot.com/lenovo-y410p-y430p-y510p-efi/)
-- **Lenovo Y700-ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y700-ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-y700-isk-efi/)
+- **Lenovo Y40p-80** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y40p-80-EFI.7z) · [Details](https://ocboot.com/lenovo-y40p-80-hackintosh-efi/)
+- **Lenovo Y410P Y430P Y510P** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y410P-Y430P-Y510P-EFI.7z) · [Details](https://ocboot.com/lenovo-y410p-y430p-y510p-hackintosh-efi/)
+- **Lenovo Y700-ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Y-Hackintosh-EFI/releases/download/latest/Lenovo-Y700-ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-y700-isk-hackintosh-efi/)
 
 ## Installation Guide
 
